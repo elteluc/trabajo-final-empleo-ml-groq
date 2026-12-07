@@ -1,0 +1,105 @@
+{
+  "objetivo": "colocadostotal",
+  "descripcion_objetivo": "'colocadostotal' Alto si es mayor a 329.00 (mediana), Bajo en otro caso",
+  "corte": 329.0,
+  "clases": [
+    "Alto",
+    "Bajo"
+  ],
+  "accuracy": 0.9174,
+  "modelo": "GradientBoosting",
+  "n_filas": 544,
+  "campos": [
+    {
+      "nombre": "anio",
+      "tipo": "num",
+      "min": 2010.0,
+      "max": 2026.0,
+      "mediana": 2018.0
+    },
+    {
+      "nombre": "acumulado_mes",
+      "tipo": "num",
+      "min": 7.0,
+      "max": 12.0,
+      "mediana": 12.0
+    },
+    {
+      "nombre": "atendidos_agricola_federal",
+      "tipo": "num",
+      "min": 0.0,
+      "max": 24962.0,
+      "mediana": 548.5
+    },
+    {
+      "nombre": "atendidos_industrial_servicios_federal",
+      "tipo": "num",
+      "min": 0.0,
+      "max": 1265.0,
+      "mediana": 0.0
+    },
+    {
+      "nombre": "atendidos_agricola_estatal",
+      "tipo": "num",
+      "min": 0.0,
+      "max": 2913.0,
+      "mediana": 0.0
+    },
+    {
+      "nombre": "atendidos_industrial_servicios_estatal",
+      "tipo": "num",
+      "min": 0.0,
+      "max": 261.0,
+      "mediana": 0.0
+    },
+    {
+      "nombre": "estado",
+      "tipo": "cat",
+      "opciones": [
+        "Aguascalientes",
+        "Baja California",
+        "Baja California Sur",
+        "Campeche",
+        "Chiapas",
+        "Chihuahua",
+        "Ciudad de Mexico",
+        "Coahuila",
+        "Colima",
+        "Distrito Federal",
+        "Durango",
+        "Estado de Mexico",
+        "Guanajuato",
+        "Guerrero",
+        "Hidalgo",
+        "Jalisco",
+        "Michoacan",
+        "Morelos",
+        "Nayarit",
+        "Nuevo Leon",
+        "Oaxaca",
+        "Puebla",
+        "Queretaro",
+        "Quintana Roo",
+        "San Luis Potosi",
+        "Sinaloa",
+        "Sonora",
+        "Tabasco",
+        "Tamaulipas",
+        "Tlaxcala",
+        "Veracruz",
+        "Yucatan",
+        "Zacatecas"
+      ],
+      "moda": "Aguascalientes"
+    }
+  ],
+  "importancias": {
+    "atendidos_agricola_federal": 0.7228921458558958,
+    "estado": 0.14120254873668406,
+    "atendidos_industrial_servicios_federal": 0.08273694358699821,
+    "anio": 0.03953244363566642,
+    "atendidos_agricola_estatal": 0.013635627375453025,
+    "atendidos_industrial_servicios_estatal": 2.908093025522289e-07,
+    "acumulado_mes": 0.0
+  }
+}
