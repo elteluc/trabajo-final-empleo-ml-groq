@@ -250,7 +250,9 @@ def pestana_busqueda():
                          for e, x in rk.head(5).iterrows())
         prompt = (
             "Eres un orientador laboral en México. Con los datos oficiales (STPS/INEGI, ENOE) y el perfil de la persona, "
-            "arma un plan breve y concreto. Usa SOLO las cifras que te doy; no inventes empresas, vacantes, enlaces ni salarios por carrera.\n\n"
+            "arma un plan breve y concreto. Usa SOLO las cifras que te doy. REGLAS ESTRICTAS: no inventes ni nombres empresas, "
+            "cámaras, universidades, portales, programas, eventos, webinars, vacantes ni enlaces que no estén en la lista de canales; "
+            "no digas que existen bases de datos de vacantes; no des salarios por carrera.\n\n"
             f"PERFIL: estudios: {r['estudios']}; carrera u ocupación: {r['carrera'] or r['area']}; habilidades: {r['habilidades'] or 'no indicadas'}; "
             f"experiencia: {r['experiencia']} años; vive en {r['estado']}; disposición a mudarse: {r['movilidad']}; "
             f"modalidad: {', '.join(r['modalidad']) or 'cualquiera'}; sueldo esperado: ${r['sueldo']:,.0f} MXN/mes (≈ {esp:.1f} salarios mínimos); "
@@ -260,7 +262,9 @@ def pestana_busqueda():
             f"el {rk.loc[propio].pct_mas_3sm:.1f}% gana más de 3 salarios mínimos.\n\n"
             "Responde en español, máximo 350 palabras, con estas secciones:\n"
             "1) Diagnóstico (qué dicen los datos para este perfil).\n"
-            "2) Dónde buscar (tipos de canales y estados prioritarios).\n"
+            "2) Dónde buscar: usa únicamente estos canales: Portal del Empleo y ferias de empleo del Servicio Nacional de Empleo (STPS); "
+            "LinkedIn; OCC Mundial; Indeed; Computrabajo; bolsa de trabajo y red de egresados de su escuela; secciones de vacantes de empresas; "
+            f"recomendaciones personales. Consejo para su sector: {CONSEJOS_SECTOR[r['sector']]} Menciona también los estados prioritarios.\n"
             "3) Plan de 30 días (pasos concretos).\n"
             "4) Cómo subir el sueldo (habilidades, certificaciones o idiomas a reforzar).\n"
             "5) Advertencia sobre las limitaciones de los datos (son estatales y por sector, no por vacante).")
