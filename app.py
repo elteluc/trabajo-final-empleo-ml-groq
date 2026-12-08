@@ -7,6 +7,8 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
+from empresas import afinidad, buscar_empresas, enlace_empresa, enlaces
+
 st.set_page_config(page_title="Empleo en México · ML + Groq", page_icon="💼", layout="wide")
 
 # ---------------------------------------------------------------- datos
@@ -126,6 +128,87 @@ def calcular_ranking(perfil, sect, des, sexo, edad, sector, pesos):
     return df.sort_values("puntaje", ascending=False)
 
 
+# ---------------------------------------------------------------- empresas (DENUE)
+AREA_BUSQUEDA = {
+    "Tecnología, finanzas, administración, derecho, contaduría o consultoría": "analista",
+    "Salud, educación, psicología o trabajo social": "salud",
+    "Industria, manufactura, ingeniería industrial o mecatrónica": "producción",
+    "Ventas, comercio, mercadotecnia o negocios": "ventas",
+    "Construcción, arquitectura o ingeniería civil": "construcción",
+    "Agricultura, agronomía, ganadería o pesca": "agrícola",
+    "Logística, transporte, telecomunicaciones o medios": "logística",
+    "Turismo, gastronomía, hotelería o restaurantes": "hotel",
+    "Administración pública o gobierno": "administrativo",
+    "Energía, minería o electricidad": "energía",
+    "Servicios personales, oficios o reparaciones": "servicios",
+}
+
+
+def obtener_token_denue():
+    try:
+        return st.secrets["INEGI_TOKEN"]
+    except Exception:
+        return os.getenv("INEGI_TOKEN")
+
+
+@st.cache_data(ttl=86400, show_spinner=False)
+def empresas_denue(token, estado, sector):
+    return buscar_empresas(token, estado, sector)
+
+
+def url_web(s):
+    s = (s or "").strip()
+    return "" if not s else (s if s.lower().startswith("http") else "http://" + s)
+
+
+def seccion_empresas(r, rk, objetivo):
+    st.markdown("**🏢 Empresas reales y vacantes para tu perfil**")
+    palabra = r["carrera"].strip() or AREA_BUSQUEDA[r["area"]]
+    edo = st.selectbox("Ver empresas y vacantes en", list(rk.index), index=list(rk.index).index(objetivo), key="edo_emp")
+    ciudad = r["ciudad"].strip() if edo == r["estado"] else ""
+    st.caption(f"Búsquedas de vacantes ya filtradas para «{palabra}» en {ciudad + ', ' if ciudad else ''}{edo}:")
+    cols = st.columns(4)
+    for col, (nombre, url) in zip(cols, enlaces(palabra, edo, ciudad).items()):
+        col.link_button(f"Buscar en {nombre}", url, width="stretch")
+
+    token = obtener_token_denue()
+    if not token:
+        st.info("El directorio de empresas (DENUE del INEGI) no está disponible en este momento.")
+        return
+    try:
+        with st.spinner("Consultando el directorio de empresas (DENUE, INEGI)..."):
+            emp = empresas_denue(token, edo, r["sector"])
+    except PermissionError:
+        st.warning("El token del DENUE no es válido. Revisa INEGI_TOKEN en los Secrets.")
+        return
+    if not emp:
+        st.warning("No encontré empresas de 51 o más personas para ese sector y estado, o el servicio del INEGI no respondió.")
+        return
+
+    texto = f"{r['carrera']} {r['habilidades']} {r['area']}"
+    filas = []
+    for e in emp:
+        total, act, tam, ubi, con = afinidad(e, texto, ciudad)
+        filas.append({"Empresa": e.get("Nombre", ""), "Actividad": e.get("Clase_actividad", ""), "Tamaño": e.get("Estrato", ""),
+                      "Ubicación": e.get("Ubicacion", ""), "Teléfono": e.get("Telefono", ""), "Correo": e.get("Correo_e", ""),
+                      "Sitio web": url_web(e.get("Sitio_internet")), "Vacantes": enlace_empresa(e.get("Nombre", ""), edo),
+                      "Afinidad (0-100)": total})
+    df = pd.DataFrame(filas).sort_values("Afinidad (0-100)", ascending=False).head(20)
+    st.markdown(f"**Empresas con 51 o más personas en {edo} · {r['sector']}** (ordenadas por afinidad con tu perfil)")
+    st.dataframe(df, hide_index=True, width="stretch", column_config={
+        "Sitio web": st.column_config.LinkColumn("Sitio web"),
+        "Vacantes": st.column_config.LinkColumn("Vacantes", display_text="Ver vacantes"),
+        "Afinidad (0-100)": st.column_config.ProgressColumn("Afinidad (0-100)", min_value=0, max_value=100, format="%d")})
+    with st.expander("¿Cómo se calcula la afinidad? (no es una probabilidad de contratación)"):
+        st.markdown("Es un índice de **qué tan bien encaja la empresa con tu perfil**, de 0 a 100:\n"
+                    "- **Actividad (hasta 50):** si la actividad de la empresa coincide con lo que estudiaste o con tus habilidades.\n"
+                    "- **Tamaño (hasta 20):** las empresas grandes suelen contratar a más personas.\n"
+                    "- **Ubicación (hasta 15):** si está en la ciudad que indicaste.\n"
+                    "- **Contacto (hasta 15):** si tiene teléfono, correo y sitio web publicados.\n\n"
+                    "Nadie publica datos de quién fue contratado y quién no, así que **no existe una probabilidad real de que te acepten**. "
+                    "El directorio (DENUE, INEGI) lista empresas, no vacantes abiertas: usa los botones de arriba para ver las ofertas vigentes.")
+
+
 # ================================================================ pestaña 1
 def pestana_busqueda():
     perfil, sect, des, fuentes = cargar_datos()
@@ -140,6 +223,7 @@ def pestana_busqueda():
         carrera = st.text_input("¿Qué estudiaste o a qué te dedicas exactamente? (opcional)",
                                 placeholder="Ej.: Ingeniería de Software, soporte técnico, ventas...")
         habilidades = st.text_input("Habilidades o idiomas clave (opcional)", placeholder="Ej.: Python, inglés intermedio, Excel...")
+        ciudad = st.text_input("Ciudad o municipio donde buscas (opcional)", placeholder="Ej.: Los Mochis, Culiacán, Monterrey...")
         c4, c5, c6 = st.columns(3)
         sexo_txt = c4.selectbox("Sexo (para comparar con personas de tu perfil)", ["Prefiero no decirlo", "Hombre", "Mujer"])
         edad = c5.selectbox("Grupo de edad", EDADES, index=1)
@@ -162,7 +246,7 @@ def pestana_busqueda():
         sector = AREAS[area]
         ranking = calcular_ranking(perfil, sect, des, sexo, edad, sector, pesos)
         st.session_state["res"] = dict(ranking=ranking, sector=sector, area=area, estudios=estudios, experiencia=experiencia,
-                                       carrera=carrera, habilidades=habilidades, sexo=sexo, edad=edad, estado=estado,
+                                       carrera=carrera, habilidades=habilidades, ciudad=ciudad, sexo=sexo, edad=edad, estado=estado,
                                        movilidad=movilidad, sueldo=sueldo, modalidad=modalidad, pesos=pesos,
                                        sm_mensual=sm_diario * 30.4)
 
@@ -243,6 +327,8 @@ def pestana_busqueda():
                 "- **Portales generales:** LinkedIn, OCC Mundial, Indeed y Computrabajo, con alertas para tu estado.\n"
                 "- **Tu universidad o escuela:** bolsa de trabajo, ferias y red de egresados.\n"
                 "- **Empresas directamente:** secciones de vacantes de las compañías más grandes de tu sector en la región.")
+
+    seccion_empresas(r, rk, objetivo)
 
     st.markdown("**🤖 Plan personalizado con IA (Groq)**")
     if st.button("Generar mi plan de búsqueda", type="primary", key="plan"):
@@ -337,7 +423,7 @@ y la desocupación, de {d.tasa_desocupacion.min():.1f}% a {d.tasa_desocupacion.m
 
 **4. Pone a prueba tu expectativa de sueldo.** Te dice qué porcentaje de personas de tu perfil gana más de lo que esperas, para negociar con realismo.
 
-**5. Te dice dónde buscar y qué hacer.** Sugiere canales según tu sector y la IA (Groq) arma un plan de 30 días con habilidades a reforzar.
+**5. Te dice dónde buscar y qué hacer.** Sugiere canales según tu sector, abre búsquedas de vacantes ya filtradas en LinkedIn, Indeed, OCC y Computrabajo, lista empresas reales del directorio del INEGI con un índice de afinidad con tu perfil y la IA (Groq) arma un plan de 30 días con habilidades a reforzar.
 
 **6. También sirve a las autoridades.** La pestaña de predicción anticipa dónde la colocación de los programas de empleo será baja, para enfocar apoyos.
 
