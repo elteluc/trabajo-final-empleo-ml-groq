@@ -1,0 +1,97 @@
+entidad,sexo,tasa_desocupacion
+Aguascalientes,Hombre,2.96
+Aguascalientes,Mujer,2.47
+Baja California,Hombre,2.53
+Baja California,Mujer,2.39
+Baja California Sur,Hombre,2.1
+Baja California Sur,Mujer,3.17
+Campeche,Hombre,2.56
+Campeche,Mujer,2.7
+Chiapas,Hombre,2.24
+Chiapas,Mujer,2.94
+Chihuahua,Hombre,2.1
+Chihuahua,Mujer,2.42
+Ciudad de México,Hombre,3.47
+Ciudad de México,Mujer,3.85
+Coahuila,Hombre,3.55
+Coahuila,Mujer,3.65
+Colima,Hombre,1.76
+Colima,Mujer,2.42
+Durango,Hombre,2.74
+Durango,Mujer,2.99
+Estado de México,Hombre,2.97
+Estado de México,Mujer,3.06
+Guanajuato,Hombre,2.86
+Guanajuato,Mujer,2.84
+Guerrero,Hombre,1.12
+Guerrero,Mujer,1.07
+Hidalgo,Hombre,1.49
+Hidalgo,Mujer,2.87
+Jalisco,Hombre,2.61
+Jalisco,Mujer,2.31
+Michoacán,Hombre,1.4
+Michoacán,Mujer,1.73
+Morelos,Hombre,1.67
+Morelos,Mujer,1.59
+Nayarit,Hombre,2.34
+Nayarit,Mujer,2.31
+Nuevo León,Hombre,2.92
+Nuevo León,Mujer,2.88
+Oaxaca,Hombre,1.45
+Oaxaca,Mujer,1.39
+Puebla,Hombre,2.6
+Puebla,Mujer,2.26
+Querétaro,Hombre,2.34
+Querétaro,Mujer,1.95
+Quintana Roo,Hombre,2.94
+Quintana Roo,Mujer,2.65
+San Luis Potosí,Hombre,3.14
+San Luis Potosí,Mujer,3.22
+Sinaloa,Hombre,2.44
+Sinaloa,Mujer,2.61
+Sonora,Hombre,2.84
+Sonora,Mujer,3.29
+Tabasco,Hombre,4.47
+Tabasco,Mujer,4.77
+Tamaulipas,Hombre,3.37
+Tamaulipas,Mujer,3.02
+Tlaxcala,Hombre,2.64
+Tlaxcala,Mujer,2.63
+Veracruz,Hombre,1.87
+Veracruz,Mujer,2.49
+Yucatán,Hombre,1.38
+Yucatán,Mujer,1.95
+Zacatecas,Hombre,2.27
+Zacatecas,Mujer,2.7
+Aguascalientes,Todos,2.76
+Baja California,Todos,2.47
+Baja California Sur,Todos,2.54
+Campeche,Todos,2.62
+Chiapas,Todos,2.46
+Chihuahua,Todos,2.23
+Ciudad de México,Todos,3.65
+Coahuila,Todos,3.59
+Colima,Todos,2.05
+Durango,Todos,2.84
+Estado de México,Todos,3.01
+Guanajuato,Todos,2.85
+Guerrero,Todos,1.1
+Hidalgo,Todos,2.09
+Jalisco,Todos,2.49
+Michoacán,Todos,1.53
+Morelos,Todos,1.63
+Nayarit,Todos,2.33
+Nuevo León,Todos,2.9
+Oaxaca,Todos,1.42
+Puebla,Todos,2.45
+Querétaro,Todos,2.17
+Quintana Roo,Todos,2.82
+San Luis Potosí,Todos,3.17
+Sinaloa,Todos,2.51
+Sonora,Todos,3.03
+Tabasco,Todos,4.58
+Tamaulipas,Todos,3.23
+Tlaxcala,Todos,2.64
+Veracruz,Todos,2.11
+Yucatán,Todos,1.62
+Zacatecas,Todos,2.43

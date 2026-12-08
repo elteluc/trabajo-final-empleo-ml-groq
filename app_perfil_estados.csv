@@ -1,0 +1,385 @@
+entidad,sexo,grupo_edad,indice_sm,pct_mas_2sm,pct_mas_3sm,pct_mas_5sm,ocupados,pct_formal
+Aguascalientes,Hombre,15 a 24 años,1.06,3.31,0.9,0.33,71956.0,40.99
+Aguascalientes,Hombre,25 a 44 años,1.66,20.33,7.19,1.95,179849.5,64.58
+Aguascalientes,Hombre,45 a 64 años,1.58,18.55,6.78,1.32,128333.75,60.29
+Aguascalientes,Hombre,Todas,1.5,16.28,5.74,1.37,398307.0,57.77
+Aguascalientes,Mujer,15 a 24 años,0.95,2.95,0.87,0.33,43884.25,47.88
+Aguascalientes,Mujer,25 a 44 años,1.32,13.53,4.58,1.13,142520.25,63.41
+Aguascalientes,Mujer,45 a 64 años,1.19,12.87,3.52,0.97,89186.5,51.88
+Aguascalientes,Mujer,Todas,1.21,11.38,3.59,0.92,283991.25,56.14
+Aguascalientes,Todos,15 a 24 años,1.02,3.17,0.89,0.33,115840.25,43.6
+Aguascalientes,Todos,25 a 44 años,1.51,17.29,6.03,1.59,322369.75,64.06
+Aguascalientes,Todos,45 a 64 años,1.42,16.15,5.4,1.17,217520.25,56.84
+Aguascalientes,Todos,Todas,1.38,14.21,4.83,1.18,682298.25,57.1
+Baja California,Hombre,15 a 24 años,1.02,2.14,0.56,0.21,148946.5,52.29
+Baja California,Hombre,25 a 44 años,1.32,7.62,1.77,0.41,506846.75,68.3
+Baja California,Hombre,45 a 64 años,1.31,8.78,2.24,0.53,358086.25,60.19
+Baja California,Hombre,Todas,1.26,7.19,1.75,0.43,1051521.5,62.39
+Baja California,Mujer,15 a 24 años,0.93,2.39,0.63,0.18,92807.5,56.3
+Baja California,Mujer,25 a 44 años,1.12,5.46,1.2,0.24,386138.75,67.08
+Baja California,Mujer,45 a 64 años,1.02,4.82,1.26,0.37,218290.5,60.5
+Baja California,Mujer,Todas,1.06,4.79,1.13,0.27,715025.5,62.64
+Baja California,Todos,15 a 24 años,0.98,2.24,0.59,0.2,241754.0,53.83
+Baja California,Todos,25 a 44 años,1.23,6.68,1.52,0.34,892985.5,67.78
+Baja California,Todos,45 a 64 años,1.2,7.24,1.85,0.47,576376.75,60.31
+Baja California,Todos,Todas,1.18,6.2,1.5,0.36,1766547.0,62.49
+Baja California Sur,Hombre,15 a 24 años,1.42,15.71,2.94,0.53,44428.0,46.55
+Baja California Sur,Hombre,25 a 44 años,2.09,39.37,15.16,3.22,132921.0,68.09
+Baja California Sur,Hombre,45 a 64 años,1.98,34.36,13.71,3.67,91315.75,62.6
+Baja California Sur,Hombre,Todas,1.93,33.18,12.53,2.98,279785.0,61.92
+Baja California Sur,Mujer,15 a 24 años,1.14,7.33,1.51,0.54,28161.75,48.2
+Baja California Sur,Mujer,25 a 44 años,1.69,24.41,9.56,1.97,101407.25,68.59
+Baja California Sur,Mujer,45 a 64 años,1.46,18.23,6.48,1.68,61379.5,55.0
+Baja California Sur,Mujer,Todas,1.51,19.42,7.13,1.59,199133.75,59.6
+Baja California Sur,Todos,15 a 24 años,1.31,12.46,2.39,0.53,72589.75,47.19
+Baja California Sur,Todos,25 a 44 años,1.92,32.9,12.74,2.68,234328.25,68.31
+Baja California Sur,Todos,45 a 64 años,1.77,27.94,10.84,2.88,152695.25,59.54
+Baja California Sur,Todos,Todas,1.75,27.48,10.29,2.4,478918.75,60.96
+Campeche,Hombre,15 a 24 años,0.91,4.21,0.95,0.22,36748.75,22.44
+Campeche,Hombre,25 a 44 años,1.36,14.4,5.14,1.3,116842.75,48.15
+Campeche,Hombre,45 a 64 años,1.3,13.8,5.5,1.58,85824.75,43.26
+Campeche,Hombre,Todas,1.25,12.28,4.53,1.22,257939.0,40.84
+Campeche,Mujer,15 a 24 años,0.75,1.44,0.54,0.13,20059.75,20.58
+Campeche,Mujer,25 a 44 años,1.06,9.26,2.58,0.49,81358.75,42.8
+Campeche,Mujer,45 a 64 años,1.02,11.28,2.9,0.46,59946.5,38.11
+Campeche,Mujer,Todas,0.99,8.86,2.44,0.43,168895.5,37.25
+Campeche,Todos,15 a 24 años,0.85,3.25,0.81,0.19,56808.5,21.79
+Campeche,Todos,25 a 44 años,1.24,12.32,4.1,0.98,198201.5,45.95
+Campeche,Todos,45 a 64 años,1.19,12.77,4.44,1.12,145771.25,41.14
+Campeche,Todos,Todas,1.15,10.94,3.71,0.91,426834.5,39.42
+Chiapas,Hombre,15 a 24 años,0.72,1.87,0.75,0.05,269908.25,8.57
+Chiapas,Hombre,25 a 44 años,0.97,5.96,1.61,0.38,652800.25,26.36
+Chiapas,Hombre,45 a 64 años,0.96,6.78,2.11,0.5,450628.75,25.54
+Chiapas,Hombre,Todas,0.91,5.49,1.64,0.35,1498031.25,22.45
+Chiapas,Mujer,15 a 24 años,0.67,0.66,0.21,0.05,105227.25,14.49
+Chiapas,Mujer,25 a 44 años,0.86,4.65,1.08,0.06,356025.5,31.11
+Chiapas,Mujer,45 a 64 años,0.86,5.49,1.64,0.37,222426.25,28.54
+Chiapas,Mujer,Todas,0.83,4.31,1.14,0.15,714021.25,27.12
+Chiapas,Todos,15 a 24 años,0.71,1.51,0.59,0.05,375135.5,10.23
+Chiapas,Todos,25 a 44 años,0.93,5.5,1.42,0.26,1008825.75,28.04
+Chiapas,Todos,45 a 64 años,0.93,6.36,1.95,0.46,673055.0,26.53
+Chiapas,Todos,Todas,0.88,5.11,1.47,0.29,2212052.5,23.96
+Chihuahua,Hombre,15 a 24 años,1.07,4.05,0.96,0.28,181005.0,52.63
+Chihuahua,Hombre,25 a 44 años,1.55,17.21,5.31,1.31,496681.5,68.71
+Chihuahua,Hombre,45 a 64 años,1.52,17.29,5.56,1.37,356086.25,61.29
+Chihuahua,Hombre,Todas,1.46,14.84,4.72,1.24,1082964.0,61.91
+Chihuahua,Mujer,15 a 24 años,0.92,2.08,0.44,0.09,112367.75,61.45
+Chihuahua,Mujer,25 a 44 años,1.25,10.5,2.59,0.58,374170.25,72.68
+Chihuahua,Mujer,45 a 64 años,1.14,9.01,2.58,0.44,245273.75,66.9
+Chihuahua,Mujer,Todas,1.15,8.58,2.25,0.44,755072.0,67.83
+Chihuahua,Todos,15 a 24 años,1.01,3.28,0.76,0.2,293372.75,56.01
+Chihuahua,Todos,25 a 44 años,1.42,14.28,4.12,0.99,870851.75,70.41
+Chihuahua,Todos,45 a 64 años,1.36,13.84,4.32,0.98,601360.0,63.58
+Chihuahua,Todos,Todas,1.33,12.21,3.69,0.91,1838036.0,64.34
+Ciudad de México,Hombre,15 a 24 años,1.04,4.75,1.19,0.43,283798.75,33.27
+Ciudad de México,Hombre,25 a 44 años,1.85,26.03,12.01,3.66,1196514.5,61.5
+Ciudad de México,Hombre,45 a 64 años,1.8,23.49,11.15,4.38,917543.25,56.87
+Ciudad de México,Hombre,Todas,1.73,22.24,10.44,3.58,2606076.5,55.43
+Ciudad de México,Mujer,15 a 24 años,0.95,3.46,0.65,0.18,198882.25,39.63
+Ciudad de México,Mujer,25 a 44 años,1.62,22.48,9.27,2.46,1041114.5,59.98
+Ciudad de México,Mujer,45 a 64 años,1.38,15.23,6.91,1.9,889329.5,52.4
+Ciudad de México,Mujer,Todas,1.43,17.06,7.35,2.02,2278775.0,53.45
+Ciudad de México,Todos,15 a 24 años,1.0,4.22,0.97,0.33,482681.0,35.89
+Ciudad de México,Todos,25 a 44 años,1.74,24.37,10.73,3.1,2237629.0,60.79
+Ciudad de México,Todos,45 a 64 años,1.59,19.4,9.05,3.15,1806872.75,54.67
+Ciudad de México,Todos,Todas,1.59,19.82,8.99,2.85,4884851.5,54.5
+Coahuila,Hombre,15 a 24 años,1.17,6.73,1.75,0.25,146902.0,62.14
+Coahuila,Hombre,25 a 44 años,1.66,21.64,7.48,1.89,446879.0,75.47
+Coahuila,Hombre,45 a 64 años,1.57,18.95,7.46,1.91,313953.25,64.95
+Coahuila,Hombre,Todas,1.54,18.03,6.49,1.62,947173.25,67.96
+Coahuila,Mujer,15 a 24 años,1.07,5.41,1.79,0.34,96732.5,59.42
+Coahuila,Mujer,25 a 44 años,1.35,13.44,4.73,0.92,306999.75,68.76
+Coahuila,Mujer,45 a 64 años,1.22,10.88,4.28,0.92,200034.25,58.99
+Coahuila,Mujer,Todas,1.25,11.14,4.06,0.82,625628.25,62.74
+Coahuila,Todos,15 a 24 años,1.13,6.22,1.77,0.28,243634.5,61.06
+Coahuila,Todos,25 a 44 años,1.54,18.31,6.37,1.5,753878.75,72.74
+Coahuila,Todos,45 a 64 años,1.43,15.79,6.22,1.52,513987.5,62.63
+Coahuila,Todos,Todas,1.42,15.3,5.53,1.31,1572801.5,65.88
+Colima,Hombre,15 a 24 años,1.18,8.89,0.94,0.25,36086.5,37.95
+Colima,Hombre,25 a 44 años,1.8,26.18,9.06,2.14,98295.0,63.39
+Colima,Hombre,45 a 64 años,1.66,22.96,7.05,1.67,69850.5,56.56
+Colima,Hombre,Todas,1.62,21.37,6.8,1.67,217979.25,55.01
+Colima,Mujer,15 a 24 años,0.96,3.6,0.68,0.0,27427.25,32.39
+Colima,Mujer,25 a 44 años,1.34,13.56,3.93,0.93,83036.25,58.04
+Colima,Mujer,45 a 64 años,1.16,10.08,3.28,0.56,54594.25,47.76
+Colima,Mujer,Todas,1.2,10.59,3.13,0.64,172810.0,49.08
+Colima,Todos,15 a 24 años,1.08,6.63,0.83,0.14,63513.75,35.55
+Colima,Todos,25 a 44 años,1.59,20.39,6.71,1.58,181331.25,60.94
+Colima,Todos,45 a 64 años,1.44,17.27,5.39,1.18,124444.75,52.7
+Colima,Todos,Todas,1.44,16.58,5.17,1.21,390789.25,52.39
+Durango,Hombre,15 a 24 años,0.95,3.47,0.78,0.05,89804.75,30.56
+Durango,Hombre,25 a 44 años,1.39,14.07,4.38,0.82,227522.25,53.4
+Durango,Hombre,45 a 64 años,1.32,11.7,4.0,1.15,164725.25,48.46
+Durango,Hombre,Todas,1.27,11.27,3.63,0.82,518980.75,46.03
+Durango,Mujer,15 a 24 años,0.8,1.39,0.21,0.04,52664.75,32.09
+Durango,Mujer,25 a 44 años,1.09,7.56,1.62,0.41,172610.75,51.74
+Durango,Mujer,45 a 64 años,1.03,7.32,2.46,0.52,113785.75,43.6
+Durango,Mujer,Todas,1.02,6.46,1.7,0.42,353767.0,45.02
+Durango,Todos,15 a 24 años,0.9,2.69,0.56,0.05,142469.5,31.12
+Durango,Todos,25 a 44 años,1.26,11.27,3.2,0.64,400133.0,52.68
+Durango,Todos,45 a 64 años,1.2,9.96,3.39,0.9,278511.0,46.47
+Durango,Todos,Todas,1.17,9.34,2.86,0.66,872747.75,45.62
+Estado de México,Hombre,15 a 24 años,0.93,2.84,0.34,0.09,640044.25,32.73
+Estado de México,Hombre,25 a 44 años,1.4,14.3,3.53,0.68,2116876.75,51.76
+Estado de México,Hombre,45 a 64 años,1.38,13.28,3.88,0.9,1741355.25,45.63
+Estado de México,Hombre,Todas,1.31,12.09,3.15,0.65,4815032.25,45.12
+Estado de México,Mujer,15 a 24 años,0.86,3.74,1.0,0.26,348059.75,30.61
+Estado de México,Mujer,25 a 44 años,1.17,9.78,2.42,0.34,1642387.75,50.91
+Estado de México,Mujer,45 a 64 años,1.07,8.83,2.91,0.6,1158077.0,39.86
+Estado de México,Mujer,Todas,1.09,8.55,2.38,0.41,3287746.0,43.35
+Estado de México,Todos,15 a 24 años,0.91,3.15,0.57,0.15,988104.0,31.98
+Estado de México,Todos,25 a 44 años,1.3,12.35,3.05,0.53,3759264.5,51.39
+Estado de México,Todos,45 a 64 años,1.26,11.51,3.49,0.78,2899432.25,43.32
+Estado de México,Todos,Todas,1.22,10.66,2.84,0.55,8102778.25,44.4
+Guanajuato,Hombre,15 a 24 años,0.9,1.68,0.4,0.09,287223.5,36.01
+Guanajuato,Hombre,25 a 44 años,1.31,10.27,3.34,0.86,761247.75,51.99
+Guanajuato,Hombre,45 a 64 años,1.26,9.91,3.36,0.97,527989.75,47.71
+Guanajuato,Hombre,Todas,1.2,8.47,2.76,0.74,1684493.75,46.04
+Guanajuato,Mujer,15 a 24 años,0.81,1.17,0.53,0.28,180205.5,34.44
+Guanajuato,Mujer,25 a 44 años,1.03,6.29,1.73,0.24,585004.5,50.85
+Guanajuato,Mujer,45 a 64 años,0.97,4.73,1.38,0.62,370832.25,44.58
+Guanajuato,Mujer,Todas,0.96,4.85,1.42,0.36,1187963.25,45.05
+Guanajuato,Todos,15 a 24 años,0.86,1.48,0.45,0.16,467429.0,35.41
+Guanajuato,Todos,25 a 44 años,1.19,8.54,2.64,0.59,1346252.25,51.49
+Guanajuato,Todos,45 a 64 años,1.13,7.72,2.53,0.82,898822.0,46.42
+Guanajuato,Todos,Todas,1.1,6.96,2.2,0.58,2872457.0,45.63
+Guerrero,Hombre,15 a 24 años,0.88,3.65,1.21,0.24,147259.25,10.9
+Guerrero,Hombre,25 a 44 años,1.18,8.82,1.94,0.41,371024.25,28.78
+Guerrero,Hombre,45 a 64 años,1.14,7.88,2.31,0.65,286427.5,25.21
+Guerrero,Hombre,Todas,1.1,7.66,2.02,0.45,898425.5,23.76
+Guerrero,Mujer,15 a 24 años,0.75,1.14,0.62,0.31,79816.0,9.38
+Guerrero,Mujer,25 a 44 años,0.9,4.44,0.98,0.25,300099.75,25.78
+Guerrero,Mujer,45 a 64 años,0.9,5.47,1.48,0.09,216048.25,25.42
+Guerrero,Mujer,Todas,0.86,4.28,1.17,0.2,656789.25,22.63
+Guerrero,Todos,15 a 24 años,0.83,2.76,1.0,0.27,227075.25,10.36
+Guerrero,Todos,25 a 44 años,1.05,6.8,1.5,0.34,671124.0,27.44
+Guerrero,Todos,45 a 64 años,1.03,6.78,1.93,0.4,502475.75,25.3
+Guerrero,Todos,Todas,1.0,6.15,1.64,0.34,1555214.75,23.28
+Hidalgo,Hombre,15 a 24 años,0.9,4.98,1.15,0.25,142378.75,20.28
+Hidalgo,Hombre,25 a 44 años,1.3,12.25,4.14,1.05,327240.0,38.76
+Hidalgo,Hombre,45 a 64 años,1.17,9.36,3.09,0.79,308644.0,27.92
+Hidalgo,Hombre,Todas,1.16,9.39,3.06,0.79,845921.5,29.69
+Hidalgo,Mujer,15 a 24 años,0.7,2.33,1.0,0.0,87744.0,13.76
+Hidalgo,Mujer,25 a 44 años,0.97,5.44,1.97,0.61,295194.25,33.43
+Hidalgo,Mujer,45 a 64 años,0.88,4.74,1.84,0.55,220744.75,26.03
+Hidalgo,Mujer,Todas,0.89,4.58,1.71,0.48,636807.25,26.91
+Hidalgo,Todos,15 a 24 años,0.83,4.01,1.09,0.16,230122.75,17.79
+Hidalgo,Todos,25 a 44 años,1.15,9.07,3.12,0.85,622434.25,36.23
+Hidalgo,Todos,45 a 64 años,1.05,7.4,2.56,0.69,529388.75,27.13
+Hidalgo,Todos,Todas,1.04,7.31,2.48,0.66,1482728.75,28.49
+Jalisco,Hombre,15 a 24 años,1.2,8.25,1.68,0.28,364046.25,33.27
+Jalisco,Hombre,25 a 44 años,1.68,22.6,5.04,0.92,1114318.0,59.65
+Jalisco,Hombre,45 a 64 años,1.7,24.74,5.95,1.24,761292.0,55.57
+Jalisco,Hombre,Todas,1.59,20.61,4.7,0.93,2350911.25,53.15
+Jalisco,Mujer,15 a 24 años,1.0,6.75,1.19,0.24,228598.75,37.83
+Jalisco,Mujer,25 a 44 años,1.33,14.18,2.88,0.51,753314.5,58.11
+Jalisco,Mujer,45 a 64 años,1.23,13.19,2.42,0.28,468743.25,48.94
+Jalisco,Mujer,Todas,1.23,12.38,2.4,0.38,1510500.75,50.78
+Jalisco,Todos,15 a 24 años,1.12,7.66,1.49,0.26,592645.0,35.03
+Jalisco,Todos,25 a 44 años,1.54,19.2,4.17,0.75,1867632.5,59.03
+Jalisco,Todos,45 a 64 años,1.52,20.38,4.62,0.88,1230035.25,53.04
+Jalisco,Todos,Todas,1.45,17.39,3.8,0.71,3861412.0,52.22
+Michoacán,Hombre,15 a 24 años,0.84,2.3,0.58,0.19,249800.25,15.48
+Michoacán,Hombre,25 a 44 años,1.25,9.62,3.36,0.62,564758.75,34.63
+Michoacán,Hombre,45 a 64 años,1.24,11.48,4.0,0.69,411219.5,35.54
+Michoacán,Hombre,Todas,1.15,8.45,2.93,0.6,1322750.75,30.29
+Michoacán,Mujer,15 a 24 años,0.69,0.44,0.01,0.0,134607.25,19.18
+Michoacán,Mujer,25 a 44 años,0.93,5.57,1.82,0.13,436879.25,37.51
+Michoacán,Mujer,45 a 64 años,0.95,5.53,1.82,0.51,297345.75,33.2
+Michoacán,Mujer,Todas,0.9,4.75,1.63,0.36,921135.75,32.09
+Michoacán,Todos,15 a 24 años,0.79,1.66,0.39,0.12,384407.5,16.77
+Michoacán,Todos,25 a 44 años,1.11,7.85,2.69,0.4,1001638.0,35.88
+Michoacán,Todos,45 a 64 años,1.12,8.98,3.09,0.61,708565.25,34.56
+Michoacán,Todos,Todas,1.04,6.93,2.39,0.5,2243886.5,31.03
+Morelos,Hombre,15 a 24 años,0.82,1.62,0.1,0.0,74939.25,20.75
+Morelos,Hombre,25 a 44 años,1.12,5.92,1.11,0.22,226149.75,39.2
+Morelos,Hombre,45 a 64 años,1.09,5.96,1.27,0.3,180875.25,36.46
+Morelos,Hombre,Todas,1.05,5.19,0.95,0.2,518292.5,34.23
+Morelos,Mujer,15 a 24 años,0.71,0.82,0.33,0.0,40528.25,18.74
+Morelos,Mujer,25 a 44 años,0.93,3.06,0.73,0.15,184818.5,42.16
+Morelos,Mujer,45 a 64 años,0.85,3.18,0.55,0.15,137353.0,34.94
+Morelos,Mujer,Todas,0.86,2.83,0.62,0.14,382228.75,35.88
+Morelos,Todos,15 a 24 años,0.78,1.35,0.18,0.0,115467.5,20.04
+Morelos,Todos,25 a 44 años,1.03,4.64,0.94,0.19,410968.25,40.53
+Morelos,Todos,45 a 64 años,0.99,4.74,0.96,0.23,318228.25,35.8
+Morelos,Todos,Todas,0.97,4.19,0.81,0.17,900521.25,34.93
+Nayarit,Hombre,15 a 24 años,1.12,6.8,1.86,0.18,63108.75,28.84
+Nayarit,Hombre,25 a 44 años,1.64,22.05,6.39,1.31,154316.25,51.58
+Nayarit,Hombre,45 a 64 años,1.42,15.4,5.31,1.41,122596.25,41.22
+Nayarit,Hombre,Todas,1.43,16.13,4.97,1.13,372217.25,42.14
+Nayarit,Mujer,15 a 24 años,0.94,3.46,1.29,0.48,46627.75,25.79
+Nayarit,Mujer,25 a 44 años,1.22,10.85,2.68,0.36,123765.0,50.86
+Nayarit,Mujer,45 a 64 años,1.1,8.88,3.26,0.59,93291.0,44.3
+Nayarit,Mujer,Todas,1.12,8.72,2.61,0.46,277369.75,42.98
+Nayarit,Todos,15 a 24 años,1.04,5.4,1.62,0.3,109736.5,27.55
+Nayarit,Todos,25 a 44 años,1.46,17.05,4.73,0.89,278081.25,51.26
+Nayarit,Todos,45 a 64 años,1.28,12.59,4.43,1.06,215887.25,42.55
+Nayarit,Todos,Todas,1.3,12.95,3.96,0.84,649587.0,42.5
+Nuevo León,Hombre,15 a 24 años,1.32,8.67,1.93,0.39,272939.25,58.67
+Nuevo León,Hombre,25 a 44 años,2.02,31.77,13.43,3.91,856667.75,73.81
+Nuevo León,Hombre,45 a 64 años,1.95,28.63,12.26,4.02,584862.25,67.03
+Nuevo León,Hombre,Todas,1.86,26.44,10.98,3.36,1788849.25,67.76
+Nuevo León,Mujer,15 a 24 años,1.2,6.67,1.91,0.24,191549.25,57.59
+Nuevo León,Mujer,25 a 44 años,1.58,18.81,7.49,2.07,560061.25,66.51
+Nuevo León,Mujer,45 a 64 años,1.36,13.09,5.39,1.24,374273.5,58.62
+Nuevo León,Mujer,Todas,1.43,14.59,5.81,1.48,1165806.25,61.23
+Nuevo León,Todos,15 a 24 años,1.27,7.85,1.92,0.33,464488.5,58.23
+Nuevo León,Todos,25 a 44 años,1.84,26.67,11.09,3.19,1416729.0,70.92
+Nuevo León,Todos,45 a 64 años,1.72,22.45,9.53,2.91,959135.75,63.75
+Nuevo León,Todos,Todas,1.69,21.74,8.93,2.61,2954655.5,65.19
+Oaxaca,Hombre,15 a 24 años,0.89,2.67,0.56,0.18,183188.25,6.98
+Oaxaca,Hombre,25 a 44 años,1.14,8.19,2.0,0.45,408018.75,23.88
+Oaxaca,Hombre,45 a 64 años,1.05,7.72,2.29,0.71,376566.5,23.39
+Oaxaca,Hombre,Todas,1.04,6.86,1.77,0.47,1075894.25,19.76
+Oaxaca,Mujer,15 a 24 años,0.66,1.52,0.31,0.0,113599.5,6.81
+Oaxaca,Mujer,25 a 44 años,0.88,4.56,1.49,0.13,342453.25,25.15
+Oaxaca,Mujer,45 a 64 años,0.81,4.41,0.86,0.18,271450.5,21.88
+Oaxaca,Mujer,Todas,0.81,4.0,1.05,0.14,780087.0,20.23
+Oaxaca,Todos,15 a 24 años,0.8,2.22,0.46,0.11,296787.75,6.92
+Oaxaca,Todos,25 a 44 años,1.02,6.53,1.76,0.3,750472.0,24.46
+Oaxaca,Todos,45 a 64 años,0.95,6.28,1.67,0.48,648017.0,22.76
+Oaxaca,Todos,Todas,0.94,5.62,1.45,0.33,1855981.25,19.96
+Puebla,Hombre,15 a 24 años,0.81,2.48,0.83,0.23,292332.0,13.67
+Puebla,Hombre,25 a 44 años,1.19,8.96,2.18,0.52,804261.0,34.78
+Puebla,Hombre,45 a 64 años,1.16,9.12,3.02,0.74,564932.25,34.16
+Puebla,Hombre,Todas,1.1,7.77,2.27,0.56,1788040.5,30.19
+Puebla,Mujer,15 a 24 años,0.73,2.27,0.34,0.04,191630.25,13.81
+Puebla,Mujer,25 a 44 años,0.92,4.46,1.42,0.14,631402.5,32.27
+Puebla,Mujer,45 a 64 años,0.89,4.35,1.47,0.5,414698.75,28.64
+Puebla,Mujer,Todas,0.88,4.05,1.26,0.24,1306519.5,27.72
+Puebla,Todos,15 a 24 años,0.78,2.4,0.64,0.15,483962.25,13.72
+Puebla,Todos,25 a 44 años,1.08,7.06,1.86,0.36,1435663.5,33.68
+Puebla,Todos,45 a 64 años,1.05,7.14,2.37,0.64,979631.0,31.83
+Puebla,Todos,Todas,1.01,6.24,1.85,0.43,3094560.0,29.14
+Querétaro,Hombre,15 a 24 años,1.04,2.78,0.38,0.04,105884.25,46.3
+Querétaro,Hombre,25 a 44 años,1.6,18.27,5.35,1.24,328138.0,69.03
+Querétaro,Hombre,45 a 64 años,1.64,18.35,7.11,2.04,218800.5,60.99
+Querétaro,Hombre,Todas,1.51,15.52,5.07,1.31,684037.75,61.25
+Querétaro,Mujer,15 a 24 años,0.94,3.17,0.32,0.0,67251.75,44.31
+Querétaro,Mujer,25 a 44 años,1.26,10.23,3.18,0.59,277582.75,64.73
+Querétaro,Mujer,45 a 64 años,1.17,8.91,3.45,0.93,162236.0,56.76
+Querétaro,Mujer,Todas,1.17,8.69,2.8,0.62,525657.5,58.3
+Querétaro,Todos,15 a 24 años,1.0,2.93,0.36,0.03,173136.0,45.53
+Querétaro,Todos,25 a 44 años,1.45,14.61,4.36,0.95,605720.75,67.06
+Querétaro,Todos,45 a 64 años,1.43,14.27,5.53,1.56,381036.5,59.19
+Querétaro,Todos,Todas,1.36,12.53,4.08,1.01,1209695.25,59.96
+Quintana Roo,Hombre,15 a 24 años,1.2,8.24,2.11,0.23,88179.75,49.26
+Quintana Roo,Hombre,25 a 44 años,1.61,21.03,5.62,1.0,300411.75,64.68
+Quintana Roo,Hombre,45 a 64 años,1.55,19.65,6.19,1.55,180499.0,54.39
+Quintana Roo,Hombre,Todas,1.52,18.51,5.25,1.07,597012.25,57.76
+Quintana Roo,Mujer,15 a 24 años,1.1,5.15,1.82,0.51,55771.25,50.95
+Quintana Roo,Mujer,25 a 44 años,1.33,12.74,3.96,1.19,214974.5,59.79
+Quintana Roo,Mujer,45 a 64 años,1.17,11.28,4.56,1.0,115678.75,46.78
+Quintana Roo,Mujer,Todas,1.24,11.08,3.77,1.01,398581.75,53.6
+Quintana Roo,Todos,15 a 24 años,1.16,7.05,2.0,0.34,143951.0,49.92
+Quintana Roo,Todos,25 a 44 años,1.49,17.59,4.93,1.08,515386.25,62.64
+Quintana Roo,Todos,45 a 64 años,1.41,16.38,5.55,1.33,296177.75,51.42
+Quintana Roo,Todos,Todas,1.41,15.54,4.66,1.05,995594.0,56.09
+San Luis Potosí,Hombre,15 a 24 años,0.9,2.27,0.62,0.08,127039.0,30.87
+San Luis Potosí,Hombre,25 a 44 años,1.35,13.21,4.09,0.79,320799.25,53.54
+San Luis Potosí,Hombre,45 a 64 años,1.27,12.67,4.44,1.06,240922.25,44.33
+San Luis Potosí,Hombre,Todas,1.21,10.69,3.59,0.75,762351.25,43.77
+San Luis Potosí,Mujer,15 a 24 años,0.83,1.55,0.37,0.14,81685.5,29.12
+San Luis Potosí,Mujer,25 a 44 años,1.12,8.08,2.67,0.56,244065.5,51.32
+San Luis Potosí,Mujer,45 a 64 años,1.02,6.84,2.2,0.16,160870.5,45.66
+San Luis Potosí,Mujer,Todas,1.03,6.52,2.16,0.41,517374.25,44.46
+San Luis Potosí,Todos,15 a 24 años,0.87,1.99,0.52,0.1,208724.5,30.19
+San Luis Potosí,Todos,25 a 44 años,1.25,11.0,3.48,0.69,564864.75,52.58
+San Luis Potosí,Todos,45 a 64 años,1.17,10.29,3.53,0.69,401792.75,44.86
+San Luis Potosí,Todos,Todas,1.14,8.97,3.0,0.61,1279725.5,44.05
+Sinaloa,Hombre,15 a 24 años,1.04,5.27,1.19,0.18,114288.0,37.49
+Sinaloa,Hombre,25 a 44 años,1.64,21.93,7.13,1.36,362553.25,60.4
+Sinaloa,Hombre,45 a 64 años,1.53,18.32,6.47,1.86,291523.75,53.7
+Sinaloa,Hombre,Todas,1.48,17.42,5.94,1.42,827252.75,52.6
+Sinaloa,Mujer,15 a 24 años,0.89,2.08,0.99,0.11,76329.25,36.88
+Sinaloa,Mujer,25 a 44 años,1.29,11.93,3.79,0.86,283287.25,59.47
+Sinaloa,Mujer,45 a 64 años,1.19,11.26,4.27,1.02,200333.5,49.13
+Sinaloa,Mujer,Todas,1.18,10.11,3.51,0.8,589926.25,50.72
+Sinaloa,Todos,15 a 24 años,0.98,4.0,1.11,0.15,190617.25,37.24
+Sinaloa,Todos,25 a 44 años,1.49,17.5,5.65,1.14,645840.5,59.99
+Sinaloa,Todos,45 a 64 años,1.39,15.43,5.57,1.52,491857.25,51.84
+Sinaloa,Todos,Todas,1.36,14.35,4.92,1.16,1417179.0,51.81
+Sonora,Hombre,15 a 24 años,1.03,4.96,1.14,0.15,125911.75,41.09
+Sonora,Hombre,25 a 44 años,1.64,20.21,7.48,2.32,361796.0,65.83
+Sonora,Hombre,45 a 64 años,1.51,17.78,7.06,2.15,286987.0,56.03
+Sonora,Hombre,Todas,1.48,16.38,6.23,1.92,833251.25,56.68
+Sonora,Mujer,15 a 24 años,0.88,2.71,0.52,0.31,80124.5,40.76
+Sonora,Mujer,25 a 44 años,1.27,11.56,3.64,0.63,305499.0,63.91
+Sonora,Mujer,45 a 64 años,1.16,10.66,4.1,0.74,198928.75,52.03
+Sonora,Mujer,Todas,1.16,9.89,3.29,0.63,612404.75,55.24
+Sonora,Todos,15 a 24 años,0.97,4.1,0.9,0.21,206036.25,40.96
+Sonora,Todos,25 a 44 años,1.47,16.23,5.72,1.54,667295.0,64.95
+Sonora,Todos,45 a 64 años,1.36,14.83,5.84,1.56,485915.75,54.39
+Sonora,Todos,Todas,1.34,13.63,4.98,1.37,1445656.0,56.07
+Tabasco,Hombre,15 a 24 años,0.85,2.75,1.05,0.16,106239.5,18.72
+Tabasco,Hombre,25 a 44 años,1.21,10.34,3.62,0.55,293073.25,40.0
+Tabasco,Hombre,45 a 64 años,1.11,9.83,3.31,0.89,224753.5,35.86
+Tabasco,Hombre,Todas,1.1,8.68,3.0,0.57,678848.75,34.17
+Tabasco,Mujer,15 a 24 años,0.73,2.81,0.16,0.04,57712.5,18.56
+Tabasco,Mujer,25 a 44 años,0.92,5.63,1.23,0.23,189619.25,36.62
+Tabasco,Mujer,45 a 64 años,0.85,5.57,1.42,0.14,152533.5,33.14
+Tabasco,Mujer,Todas,0.86,5.14,1.16,0.18,419403.25,32.01
+Tabasco,Todos,15 a 24 años,0.81,2.77,0.75,0.12,163952.0,18.66
+Tabasco,Todos,25 a 44 años,1.1,8.57,2.72,0.43,482692.5,38.67
+Tabasco,Todos,45 a 64 años,1.01,8.07,2.53,0.58,377287.0,34.76
+Tabasco,Todos,Todas,1.01,7.34,2.3,0.42,1098252.0,33.35
+Tamaulipas,Hombre,15 a 24 años,0.86,2.74,0.62,0.27,136920.0,49.96
+Tamaulipas,Hombre,25 a 44 años,1.21,9.85,3.26,0.6,437782.0,63.09
+Tamaulipas,Hombre,45 a 64 años,1.18,9.15,3.18,0.75,347126.25,54.56
+Tamaulipas,Hombre,Todas,1.14,8.43,2.84,0.62,987825.0,56.36
+Tamaulipas,Mujer,15 a 24 años,0.74,1.03,0.24,0.06,86552.0,44.18
+Tamaulipas,Mujer,25 a 44 años,1.0,6.14,1.71,0.38,318957.25,59.36
+Tamaulipas,Mujer,45 a 64 años,0.98,7.4,1.99,0.42,235250.5,51.66
+Tamaulipas,Mujer,Todas,0.94,5.76,1.6,0.33,672140.0,53.34
+Tamaulipas,Todos,15 a 24 años,0.81,2.07,0.47,0.19,223472.0,47.72
+Tamaulipas,Todos,25 a 44 años,1.12,8.28,2.6,0.51,756739.25,61.52
+Tamaulipas,Todos,45 a 64 años,1.1,8.43,2.69,0.62,582376.75,53.39
+Tamaulipas,Todos,Todas,1.06,7.34,2.33,0.5,1659965.0,55.14
+Tlaxcala,Hombre,15 a 24 años,0.82,1.86,0.67,0.17,69788.5,18.96
+Tlaxcala,Hombre,25 a 44 años,1.16,8.43,1.98,0.43,169327.75,36.42
+Tlaxcala,Hombre,45 a 64 años,1.11,8.09,2.67,0.68,125075.25,28.88
+Tlaxcala,Hombre,Todas,1.06,6.94,1.91,0.45,394545.25,29.09
+Tlaxcala,Mujer,15 a 24 años,0.66,0.74,0.4,0.0,40453.75,17.62
+Tlaxcala,Mujer,25 a 44 años,0.89,4.04,0.81,0.05,133933.5,34.39
+Tlaxcala,Mujer,45 a 64 años,0.84,5.4,1.46,0.32,91697.25,25.78
+Tlaxcala,Mujer,Todas,0.83,3.96,0.96,0.13,280147.0,27.92
+Tlaxcala,Todos,15 a 24 años,0.76,1.45,0.57,0.11,110242.25,18.47
+Tlaxcala,Todos,25 a 44 años,1.05,6.54,1.48,0.27,303261.25,35.52
+Tlaxcala,Todos,45 a 64 años,1.0,6.95,2.16,0.53,216772.5,27.57
+Tlaxcala,Todos,Todas,0.97,5.71,1.52,0.32,674692.25,28.6
+Veracruz,Hombre,15 a 24 años,0.85,2.74,0.81,0.16,304716.5,19.92
+Veracruz,Hombre,25 a 44 años,1.15,8.73,2.78,0.71,783422.5,37.67
+Veracruz,Hombre,45 a 64 años,1.1,9.69,2.93,0.67,760258.0,33.07
+Veracruz,Hombre,Todas,1.06,7.84,2.45,0.6,2052573.25,31.68
+Veracruz,Mujer,15 a 24 años,0.7,0.37,0.21,0.04,137335.0,21.41
+Veracruz,Mujer,25 a 44 años,0.91,4.77,1.89,0.13,596318.25,36.44
+Veracruz,Mujer,45 a 64 años,0.88,6.14,1.63,0.16,449296.25,26.42
+Veracruz,Mujer,Todas,0.86,4.58,1.53,0.12,1259992.75,29.64
+Veracruz,Todos,15 a 24 años,0.81,2.04,0.64,0.12,442051.5,20.38
+Veracruz,Todos,25 a 44 años,1.05,7.0,2.39,0.45,1379740.75,37.14
+Veracruz,Todos,45 a 64 años,1.01,8.33,2.43,0.48,1209554.25,30.6
+Veracruz,Todos,Todas,0.98,6.58,2.1,0.42,3312566.0,30.9
+Yucatán,Hombre,15 a 24 años,0.92,2.96,0.86,0.2,118532.75,26.15
+Yucatán,Hombre,25 a 44 años,1.47,16.07,5.14,1.16,334876.0,51.44
+Yucatán,Hombre,45 a 64 años,1.45,15.55,7.06,2.19,224233.75,46.92
+Yucatán,Hombre,Todas,1.35,13.26,4.98,1.38,727958.25,43.76
+Yucatán,Mujer,15 a 24 años,0.81,1.84,0.56,0.15,75740.25,22.98
+Yucatán,Mujer,25 a 44 años,1.1,8.73,3.24,0.72,255993.75,42.27
+Yucatán,Mujer,45 a 64 años,1.06,9.63,3.93,0.77,167461.5,36.58
+Yucatán,Mujer,Todas,1.03,7.86,3.01,0.64,521559.0,36.45
+Yucatán,Todos,15 a 24 años,0.88,2.54,0.74,0.18,194273.0,24.92
+Yucatán,Todos,25 a 44 años,1.31,12.91,4.32,0.97,590869.75,47.46
+Yucatán,Todos,45 a 64 años,1.28,13.01,5.72,1.58,391695.25,42.5
+Yucatán,Todos,Todas,1.21,11.01,4.16,1.07,1249517.25,40.71
+Zacatecas,Hombre,15 a 24 años,0.85,1.39,0.2,0.02,76988.5,17.61
+Zacatecas,Hombre,25 a 44 años,1.31,11.51,3.68,0.51,169963.75,45.93
+Zacatecas,Hombre,45 a 64 años,1.21,10.04,3.07,0.8,142670.75,40.07
+Zacatecas,Hombre,Todas,1.16,8.96,2.7,0.5,423751.5,36.82
+Zacatecas,Mujer,15 a 24 años,0.78,0.56,0.23,0.18,41899.0,29.28
+Zacatecas,Mujer,25 a 44 años,1.06,6.97,2.13,0.36,123363.0,49.59
+Zacatecas,Mujer,45 a 64 años,0.95,5.06,1.25,0.12,84479.75,44.36
+Zacatecas,Mujer,Todas,0.97,5.23,1.55,0.25,261761.25,43.48
+Zacatecas,Todos,15 a 24 años,0.82,1.09,0.21,0.07,118887.5,21.72
+Zacatecas,Todos,25 a 44 años,1.21,9.62,3.04,0.45,293326.75,47.47
+Zacatecas,Todos,45 a 64 años,1.11,8.16,2.39,0.55,227150.5,41.67
+Zacatecas,Todos,Todas,1.09,7.52,2.25,0.4,685512.75,39.36
